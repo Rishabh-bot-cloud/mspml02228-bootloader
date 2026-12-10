@@ -1,7 +1,7 @@
 /*
-*   Tests GPIO and Trng
-*   Randomly tries lighting all 3 LEDS
-* */
+ *   Tests GPIO and Trng
+ *   Randomly tries lighting all 3 LEDS
+ * */
 
 #![no_std]
 #![no_main]
@@ -16,9 +16,9 @@ use cortex_m_rt::entry;
 
 use core::arch::asm;
 use mspm0l2228_hal::{
-    dma, gpio, pac,
+    dma, gpio,
     iomux::{self, Gpioa16, GpioaPinBundle, Gpiob9, Gpiob10, GpiobPinBundle},
-    trng,
+    pac, trng,
     uart::UartWrite,
 };
 

@@ -8,8 +8,8 @@ use embedded_hal::digital::{
 use paste::paste;
 use seq_macro::seq;
 
-use crate::pac;
 use crate::iomux::{self, Iomux, Pin as IomuxPin, PinFunction, Supports};
+use crate::pac;
 
 struct PortSlot<T>(UnsafeCell<Option<T>>);
 
