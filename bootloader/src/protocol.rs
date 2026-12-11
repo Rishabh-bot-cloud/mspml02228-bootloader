@@ -9,6 +9,10 @@ pub enum Command {
 pub enum Status {
     Ack = 0x00,
     InvalidCommand = 0xFF,
+    InvalidSlot = 0xFE,
+    FlashError = 0xFD,
+    InvalidSize = 0xFC,
+    InvalidMetadata = 0xFB,
 }
 
 impl TryFrom<u8> for Command {
