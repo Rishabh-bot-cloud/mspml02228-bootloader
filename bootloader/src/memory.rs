@@ -7,15 +7,15 @@ pub const EXECUTION_ADDRESS: usize = 0x00020000;
 pub const EXECUTION_SIZE: usize = 1024;
 
 pub const DOWNLOAD_ADDRESS: usize = 0x00026400;
-pub const DOWNLOAD_SIZE: usize = 1024;
+pub const DOWNLOAD_SIZE: usize = 2048;
 
 
 // Bootloader           0x00000000       0x00020000         128 KiB
 // Execution Region     0x00020000       0x00020400           1 KiB
 // Metadata Region      0x00020400       0x00024400          16 KiB
 // Image Slots          0x00024400       0x00026400           8 KiB
-// Download Region      0x00026400       0x00026800           1 KiB
-// Reserved Region      0x00026800       0x00040000         102 KiB
+// Download Region      0x00026400       0x00026C00           2 KiB
+// Reserved Region      0x00026800       0x00040000         101 KiB
 
 
 pub fn slot_address(slot: usize) -> Option<usize> {

@@ -13,6 +13,10 @@ pub enum Status {
     FlashError = 0xFD,
     InvalidSize = 0xFC,
     InvalidMetadata = 0xFB,
+    InvalidEntryPoint = 0xFA,
+    InvalidHash = 0xF9,
+    InvalidSignature = 0xF8,
+    RollbackDetected = 0xF7,
 }
 
 impl TryFrom<u8> for Command {

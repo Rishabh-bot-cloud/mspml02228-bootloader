@@ -11,3 +11,4 @@ embedded-hal = "1.0.0"
 mspm0l2228-hal = { version = "0.1.0", path = "../hal" }
 panic-halt = "1.0.0"
 ed25519-dalek = { version = "3", default-features = false}
+sha2 = { version = "0.10", default-features = false }
